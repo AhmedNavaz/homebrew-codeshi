@@ -1,5 +1,5 @@
 # Cask for the personal tap AhmedNavaz/homebrew-codeshi (copy this file to Casks/codeshi.rb in that repo).
-# Install: brew tap AhmedNavaz/codeshi && brew install --cask codeshi
+# Install: brew tap AhmedNavaz/codeshi && brew trust AhmedNavaz/codeshi && brew install --cask codeshi
 # Checksums come from the release's SHA256SUMS.txt. Update version and both sha256 values per release.
 cask "codeshi" do
   version "0.65.0"
