@@ -2,15 +2,15 @@
 # Install: brew tap AhmedNavaz/codeshi && brew trust AhmedNavaz/codeshi && brew install --cask codeshi
 # Checksums come from the release's SHA256SUMS.txt. Update version and both sha256 values per release.
 cask "codeshi" do
-  version "1.5.0"
+  version "1.6.0"
 
   on_arm do
-    sha256 "47aee60ba9f22ecb4f3d8259613a1f6ea2ac081e11b2ab75771a69c9ff7e7efe"
+    sha256 "72e8b1c418b48991efac3c84392ba2e53f2583ea2925a5ba28d8557a1435559b"
 
     url "https://github.com/AhmedNavaz/codeshi/releases/download/v#{version}/Codeshi-#{version}-mac-apple-silicon.zip"
   end
   on_intel do
-    sha256 "87971dd528e16bc5968b881b5aa4a4a0d35f66397e3467ecc3deb19601d5f637"
+    sha256 "0ef4f36364132a2225aebdb8de273329e67d44e19c2f5d106ee794fbd32fe974"
 
     url "https://github.com/AhmedNavaz/codeshi/releases/download/v#{version}/Codeshi-#{version}-mac-intel.zip"
   end
